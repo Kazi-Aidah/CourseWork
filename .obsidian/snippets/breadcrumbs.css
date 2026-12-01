@@ -1,0 +1,24 @@
+/* ---- breadcrumbs
+types:
+- internal (in-vault) files
+	- (toggle) hide internal breadcrumbs
+	- (class-select) internal breadcrumbs alignment -> left, center, right
+	
+- external files
+	- (toggle) hide external breadcrumbs
+	- (class-select) external breadcrumbs alignment -> left, center, right
+
+TBA: add style settings + alignments
+
+----------------- */
+
+/* internal files */
+.view-header-title-parent:not(.mod-external-file) {
+	display: none;
+}
+
+/* external files */
+.view-header-title-parent.mod-external-file {
+	display: none;
+}
+
